@@ -1,0 +1,14 @@
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.streamlit/secrets.toml
+wardrobe_images/
+*.json
+*.tmp
+*.png
+*.jpeg
+*.jpg
+*.heic
+*.webp
